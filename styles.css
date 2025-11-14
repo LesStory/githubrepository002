@@ -1,0 +1,10 @@
+body {
+  background-color: blue;
+}
+h1 {
+  text-align: center;
+  background-color: orange;
+}
+li {
+  padding: 0.5rem;
+}
